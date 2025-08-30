@@ -1,0 +1,21 @@
+body {
+    /* background-image: url("OIP.jpeg");  */
+    background-color: black;
+}
+
+img {
+   width: 100%;
+   height: 100%; 
+}
+
+h1 {
+    font-size: 189px;
+    color: goldenrod;
+    text-align: center;
+}
+
+ul > li {
+    color:darkkhaki;
+    text-align: center;
+    
+}
